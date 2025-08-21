@@ -2,7 +2,7 @@
 
 This repository contains code and experiments for fine-tuning language models on a custom dataset using a Jupyter Notebook. The notebook walks through the entire workflow — from preprocessing the dataset to training, evaluation, and inference.
 
-📌 Features
+# 📌 Features
 
 Data preprocessing and cleaning for custom dataset
 
